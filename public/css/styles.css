@@ -1,0 +1,34 @@
+:root {
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #0d6efd;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.page-wrap {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.small-muted {
+  color: var(--muted);
+}
+
+.hidden {
+  display: none !important;
+}
