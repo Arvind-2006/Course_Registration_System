@@ -1,0 +1,59 @@
+npm init -y
+
+npm install express mongoose express-session connect-mongo bcrypt dotenv && npm install --save-dev nodemon
+
+npm install express mongoose express-session connect-mongo bcrypt dotenv; npm install --save-dev nodemon
+
+
+node -e "const fs=require('fs');const p='package.json';const j=JSON.parse(fs.readFileSync(p,'utf8'));j.main='server.js';j.scripts={start:'node server.js',dev:'nodemon server.js'};j.description='Course Registration System using Express and MongoDB';fs.writeFileSync(p,JSON.stringify(j,null,2));"
+
+@'
+# Course Registration System
+
+A full-stack Course Registration System built with Node.js, Express, MongoDB, Bootstrap, jQuery, and AJAX.
+
+## Features
+
+- User signup/login/logout with session-based authentication
+- Password hashing with bcrypt
+- Course CRUD (admin only for create/update/delete)
+- User enrollment with duplicate prevention
+- My Courses page for enrolled courses
+- Responsive Bootstrap UI
+- AJAX-based forms and dynamic rendering
+
+## Project Structure
+
+- `public/` frontend static assets (HTML/CSS/JS)
+- `models/` mongoose schemas
+- `controllers/` request handlers
+- `routes/` API routes
+- `middleware/` auth guards
+- `config/` DB connection
+- `server.js` application entry
+
+## Setup
+
+1. Install dependencies:
+   - `npm install`
+2. Create `.env` from `.env.example` and update values.
+3. Ensure MongoDB is running.
+4. Start app:
+   - Development: `npm run dev`
+   - Production: `npm start`
+
+## Default URLs
+
+- Home: `http://localhost:5000/`
+- Courses: `http://localhost:5000/html/courses.html`
+- Signup: `http://localhost:5000/html/signup.html`
+- Login: `http://localhost:5000/html/login.html`
+'@ | Set-Content -Path "README.md"
+
+node --check server.js
+
+
+
+
+
+node -e "const mongoose=require('mongoose'); const Course=require('./models/Course'); (async()=>{ const uri='mongodb://127.0.0.1:27017/course_registration_system'; await mongoose.connect(uri); const courses=[{title:'Full Stack Web Development',description:'Learn Node.js, Express, MongoDB, and frontend integration.',instructor:'Dr. Ramesh Kumar',duration:'8 Weeks'},{title:'Database Design Fundamentals',description:'Schema design, normalization, indexing, and query optimization.',instructor:'Prof. Anita Sharma',duration:'6 Weeks'},{title:'JavaScript Advanced Concepts',description:'Deep dive into async programming, closures, prototypes, and ES6+.',instructor:'Mr. Vikram Rao',duration:'5 Weeks'},{title:'Responsive UI with Bootstrap',description:'Build mobile-first responsive interfaces using Bootstrap components.',instructor:'Ms. Priya Nair',duration:'4 Weeks'},{title:'REST API Development',description:'Design secure and scalable RESTful APIs with Express and best practices.',instructor:'Dr. Sneha Iyer',duration:'7 Weeks'}]; const existing=await Course.countDocuments(); if(existing===0){ await Course.insertMany(courses); console.log('Inserted',courses.length,'courses'); } else { console.log('Courses already exist:',existing); } const total=await Course.countDocuments(); console.log('Total courses now:',total); await mongoose.disconnect(); })().catch(async e=>{console.error(e.message); try{await mongoose.disconnect();}catch{} process.exit(1);});"

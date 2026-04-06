@@ -1,4 +1,4 @@
-const renderCourseCard = (course, isLoggedIn, isAdmin) => {
+const renderCourseCard = (course, isLoggedIn, isAdmin, colorClass) => {
   const adminButtons = isAdmin
     ? `<div class="d-flex gap-2 mt-2">
          <button class="btn btn-sm btn-warning edit-course" data-id="${course._id}">Edit</button>
@@ -12,7 +12,7 @@ const renderCourseCard = (course, isLoggedIn, isAdmin) => {
 
   return `
     <div class="col-md-6 col-lg-4">
-      <div class="card p-3 h-100">
+      <div class="card p-3 h-100 ${colorClass}">
         <h5>${course.title}</h5>
         <p class="small-muted mb-1"><strong>Instructor:</strong> ${course.instructor}</p>
         <p class="small-muted mb-1"><strong>Duration:</strong> ${course.duration}</p>
@@ -36,7 +36,14 @@ const loadCourses = () => {
         return $("#courseList").html("<p class='small-muted'>No courses found.</p>");
       }
 
-      const html = data.courses.map((course) => renderCourseCard(course, isLoggedIn, isAdmin)).join("");
+      const colorClasses = ["course-color-1", "course-color-2", "course-color-3", "course-color-4", "course-color-5"];
+      const html = data.courses
+        .map((course, idx) => {
+          const colorClass = colorClasses[idx % colorClasses.length];
+          return renderCourseCard(course, isLoggedIn, isAdmin, colorClass);
+        })
+        .join("");
+
       $("#courseList").html(html);
     })
     .fail(function () {

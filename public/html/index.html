@@ -10,6 +10,7 @@
   <body>
     <div id="navbar-placeholder"></div>
     <main class="container page-wrap">
+      <!-- Hero Section -->
       <div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
         <div class="container-fluid py-3">
           <h1 class="display-6 fw-bold">Course Registration System</h1>
@@ -19,6 +20,209 @@
           <a href="/html/courses.html" class="btn btn-primary btn-lg">Explore Courses</a>
         </div>
       </div>
+
+      <!-- About Section -->
+      <section style="background: linear-gradient(to bottom, #ffffff, #f6f8fb);" class="py-5">
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <!-- About Introduction -->
+            <div class="bg-light rounded-3 p-5 mb-5 shadow-sm">
+              <h2 class="display-5 fw-bold mb-4">About CourseHub</h2>
+              <p class="lead">
+                CourseHub is a modern, full-stack web application designed to revolutionize how students discover, 
+                register for, and manage their academic courses. Built with cutting-edge technologies, our platform 
+                provides an intuitive and seamless experience for course enrollment, making educational accessibility 
+                a priority for institutions and learners worldwide.
+              </p>
+              <p class="fs-5 mt-3">
+                Whether you're a student seeking to expand your knowledge or an institution looking to streamline 
+                course management, CourseHub delivers the tools you need to succeed in today's digital learning environment.
+              </p>
+            </div>
+
+            <!-- Features Section -->
+            <div class="mb-5">
+              <h3 class="display-6 fw-bold mb-4">Key Features</h3>
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="bg-white p-4 rounded-3 shadow-sm h-100 border border-start border-primary border-4" style="transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0, 0, 0, 0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='';">
+                    <h5 class="fw-bold mb-3">👤 User Authentication</h5>
+                    <p class="text-muted">Secure sign-up and login system with password encryption, ensuring your 
+                      account is protected with industry-standard security protocols.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bg-white p-4 rounded-3 shadow-sm h-100 border border-start border-success border-4" style="transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0, 0, 0, 0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='';">
+                    <h5 class="fw-bold mb-3">📚 Course Catalog</h5>
+                    <p class="text-muted">Browse an extensive catalog of courses across various disciplines with 
+                      detailed descriptions, prerequisites, instructors, and enrollment information.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bg-white p-4 rounded-3 shadow-sm h-100 border border-start border-danger border-4" style="transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0, 0, 0, 0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='';">
+                    <h5 class="fw-bold mb-3">✅ Easy Enrollment</h5>
+                    <p class="text-muted">One-click course enrollment with real-time confirmation. Track your 
+                      enrolled courses and manage your academic schedule effortlessly.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bg-white p-4 rounded-3 shadow-sm h-100 border border-start border-warning border-4" style="transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0, 0, 0, 0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='';">
+                    <h5 class="fw-bold mb-3">⚡ AJAX Integration</h5>
+                    <p class="text-muted">Experience lightning-fast, seamless interactions without page reloads. 
+                      Our AJAX-powered interface provides a smooth, modern user experience.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bg-white p-4 rounded-3 shadow-sm h-100 border border-start border-info border-4" style="transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0, 0, 0, 0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='';">
+                    <h5 class="fw-bold mb-3">📊 Dashboard</h5>
+                    <p class="text-muted">Personalized dashboard showcasing your enrolled courses, schedule overview, 
+                      and quick access to important academic information.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bg-white p-4 rounded-3 shadow-sm h-100 border border-start border-secondary border-4" style="transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0, 0, 0, 0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='';">
+                    <h5 class="fw-bold mb-3">🔒 Secure Data</h5>
+                    <p class="text-muted">Your personal and academic data is protected with robust security measures, 
+                      including encrypted connections and secure database management.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          <!--  Technology Stack
+            <div class="bg-light rounded-3 p-5 mb-5 shadow-sm">
+              <h3 class="display-6 fw-bold mb-4">Technology Stack</h3>
+              <p class="mb-4">CourseHub is built on a modern, scalable technology foundation:</p>
+              
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <h6 class="fw-bold text-primary mb-2">Backend</h6>
+                  <ul class="list-unstyled text-muted">
+                    <li>✓ Node.js & Express.js</li>
+                    <li>✓ RESTful API Architecture</li>
+                    <li>✓ JWT Authentication</li>
+                    <li>✓ Database Integration (MongoDB/SQL)</li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <h6 class="fw-bold text-success mb-2">Frontend</h6>
+                  <ul class="list-unstyled text-muted">
+                    <li>✓ HTML5 & CSS3</li>
+                    <li>✓ JavaScript (ES6+)</li>
+                    <li>✓ Bootstrap 5 Framework</li>
+                    <li>✓ jQuery & AJAX</li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <h6 class="fw-bold text-danger mb-2">Security</h6>
+                  <ul class="list-unstyled text-muted">
+                    <li>✓ Password Hashing (bcrypt)</li>
+                    <li>✓ CORS Protection</li>
+                    <li>✓ Session Management</li>
+                    <li>✓ SQL Injection Prevention</li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <h6 class="fw-bold text-warning mb-2">Tools & Services</h6>
+                  <ul class="list-unstyled text-muted">
+                    <li>✓ npm Package Manager</li>
+                    <li>✓ Git Version Control</li>
+                    <li>✓ Responsive Design</li>
+                    <li>✓ Real-time Updates</li>
+                  </ul>
+                </div>
+              </div>
+            </div>  -->
+
+            <!-- How It Works -->
+            <div class="mb-5">
+              <h3 class="display-6 fw-bold mb-4">How It Works</h3>
+              <div class="row g-3">
+                <div class="col-md-3 text-center">
+                  <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px; font-size: 24px;">
+                    1
+                  </div>
+                  <h6 class="fw-bold">Create Account</h6>
+                  <p class="small text-muted">Sign up with your credentials and create your account in minutes.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                  <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px; font-size: 24px;">
+                    2
+                  </div>
+                  <h6 class="fw-bold">Browse Courses</h6>
+                  <p class="small text-muted">Explore our comprehensive catalog of available courses.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                  <div class="bg-warning text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px; font-size: 24px;">
+                    3
+                  </div>
+                  <h6 class="fw-bold">Enroll</h6>
+                  <p class="small text-muted">Select courses and enroll with a single click.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                  <div class="bg-danger text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 60px; height: 60px; font-size: 24px;">
+                    4
+                  </div>
+                  <h6 class="fw-bold">Manage</h6>
+                  <p class="small text-muted">Access your dashboard and manage your enrolled courses.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Benefits -->
+            <div class="bg-light rounded-3 p-5 mb-5 shadow-sm">
+              <h3 class="display-6 fw-bold mb-4">Benefits for Students</h3>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <p><strong>🎓 Flexible Learning:</strong> Enroll in courses at your own pace and manage your academic schedule efficiently.</p>
+                </div>
+                <div class="col-md-6">
+                  <p><strong>🌍 Wide Course Selection:</strong> Access a diverse range of courses from various disciplines and skill levels.</p>
+                </div>
+                <div class="col-md-6">
+                  <p><strong>⏱️ Time-Saving:</strong> Streamlined enrollment process saves you time and eliminates manual paperwork.</p>
+                </div>
+                <div class="col-md-6">
+                  <p><strong>📱 Mobile Ready:</strong> Fully responsive design works seamlessly on desktop, tablet, and mobile devices.</p>
+                </div>
+                <div class="col-md-6">
+                  <p><strong>🔔 Instant Notifications:</strong> Real-time feedback and confirmations for all your enrollment actions.</p>
+                </div>
+                <div class="col-md-6">
+                  <p><strong>💼 Professional Experience:</strong> Built with modern web technologies reflecting real-world development practices.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Vision -->
+            <div class="bg-white rounded-3 p-5 mb-5 shadow-sm border border-primary">
+              <h3 class="display-6 fw-bold mb-4">Our Vision</h3>
+              <p class="fs-5 mb-3">
+                CourseHub envisions a future where educational institutions can empower their students with accessible, 
+                intuitive, and technology-driven course management solutions. We believe that technology should simplify 
+                the learning journey, not complicate it.
+              </p>
+              <p class="fs-5 mb-3">
+                Our mission is to bridge the gap between traditional education systems and modern digital platforms, 
+                creating an ecosystem where students can easily discover, enroll, and manage their academic pursuits 
+                while educators can focus on delivering quality education.
+              </p>
+              <p class="fs-5">
+                Through continuous innovation and user-centered design, we're committed to becoming the go-to platform 
+                for course registration and academic management worldwide.
+              </p>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="text-center rounded-3 p-5 shadow-sm text-white" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <h3 class="fw-bold mb-3">Ready to Get Started?</h3>
+              <p class="mb-4" style="color: rgba(255, 255, 255, 0.7);">Join thousands of students already using CourseHub to manage their academic journey.</p>
+              <a href="/html/signup.html" class="btn btn-light btn-lg me-2">Sign Up Now</a>
+              <a href="/html/courses.html" class="btn btn-outline-light btn-lg">Browse Courses</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>

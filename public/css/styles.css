@@ -29,6 +29,41 @@ body {
   color: var(--muted);
 }
 
+.course-color-1 {
+  border-left: 0.5rem solid #879fb3;
+  background: #87fccc;
+  /* background: #131518; */
+}
+
+.course-color-2 {
+  border-left: 0.5rem solid #0f9d58;
+  background: #e6f4ea;
+}
+
+.course-color-3 {
+  border-left: 0.5rem solid #341593;
+  background: #fff7e6;
+}
+
+.course-color-4 {
+  border-left: 0.5rem solid #ea4335;
+  background: #fdecea;
+}
+
+.course-color-5 {
+  border-left: 0.5rem solid #b9d623;
+  background: #fdecea;
+}
+
+.course-color-1:hover,
+.course-color-2:hover,
+.course-color-3:hover,
+.course-color-4:hover,
+.course-color-5:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.12);
+}
+
 .hidden {
   display: none !important;
 }
