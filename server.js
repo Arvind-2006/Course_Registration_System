@@ -23,6 +23,7 @@ app.use(
     secret: process.env.SESSION_SECRET || "dev_secret",
     resave: false,
     saveUninitialized: false,
+    
     store: MongoStore.create({ mongoUrl: mongoUri }),
     cookie: {
       httpOnly: true,

@@ -30,29 +30,28 @@ body {
 }
 
 .course-color-1 {
-  border-left: 0.5rem solid #879fb3;
-  background: #87fccc;
-  /* background: #131518; */
+  border-left: 0.5rem solid #5b8db8;
+  background: #b3f0e0;
 }
 
 .course-color-2 {
-  border-left: 0.5rem solid #0f9d58;
-  background: #e6f4ea;
+  border-left: 0.5rem solid #2db74d;
+  background: #d4f7e1;
 }
 
 .course-color-3 {
-  border-left: 0.5rem solid #341593;
-  background: #fff7e6;
+  border-left: 0.5rem solid #5633c4;
+  background: #f5edff;
 }
 
 .course-color-4 {
-  border-left: 0.5rem solid #ea4335;
-  background: #fdecea;
+  border-left: 0.5rem solid #e85252;
+  background: #ffe6e3;
 }
 
 .course-color-5 {
-  border-left: 0.5rem solid #b9d623;
-  background: #fdecea;
+  border-left: 0.5rem solid #c9d929;
+  background: #f5ffd9;
 }
 
 .course-color-1:hover,
