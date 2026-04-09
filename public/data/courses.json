@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Web Development Fundamentals",
+    "description": "Learn HTML, CSS, and JavaScript basics for web development",
+    "instructor": "John Doe",
+    "duration": "6 weeks",
+    "category": "Web Development",
+    "level": "Beginner",
+    "students": 145
+  },
+  {
+    "id": 2,
+    "title": "Advanced JavaScript & ES6+",
+    "description": "Master ES6+ features, async programming, and design patterns",
+    "instructor": "Jane Smith",
+    "duration": "8 weeks",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "students": 98
+  },
+  {
+    "id": 3,
+    "title": "React for Beginners",
+    "description": "Build interactive UIs with React, hooks, and state management",
+    "instructor": "Mike Johnson",
+    "duration": "7 weeks",
+    "category": "Frontend Frameworks",
+    "level": "Intermediate",
+    "students": 167
+  },
+  {
+    "id": 4,
+    "title": "Node.js Backend Development",
+    "description": "Create scalable backend applications with Node.js and Express",
+    "instructor": "Sarah Williams",
+    "duration": "8 weeks",
+    "category": "Backend Development",
+    "level": "Intermediate",
+    "students": 132
+  },
+  {
+    "id": 5,
+    "title": "Database Design with MongoDB",
+    "description": "Learn NoSQL database design, schemas, and MongoDB best practices",
+    "instructor": "David Brown",
+    "duration": "6 weeks",
+    "category": "Databases",
+    "level": "Intermediate",
+    "students": 87
+  },
+  {
+    "id": 6,
+    "title": "Vue.js Mastery",
+    "description": "Learn Vue.js framework with composition API and state management",
+    "instructor": "Emily Chen",
+    "duration": "7 weeks",
+    "category": "Frontend Frameworks",
+    "level": "Intermediate",
+    "students": 112
+  },
+  {
+    "id": 7,
+    "title": "TypeScript for JavaScript Developers",
+    "description": "Master TypeScript to write scalable, type-safe JavaScript code",
+    "instructor": "Alex Kumar",
+    "duration": "5 weeks",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "students": 156
+  },
+  {
+    "id": 8,
+    "title": "RESTful API Design & Development",
+    "description": "Design and build secure, scalable REST APIs with best practices",
+    "instructor": "Marcus Lee",
+    "duration": "6 weeks",
+    "category": "Backend Development",
+    "level": "Intermediate",
+    "students": 129
+  },
+  {
+    "id": 9,
+    "title": "CSS Advanced Styling & Animations",
+    "description": "Master CSS Grid, Flexbox, animations, and responsive design",
+    "instructor": "Lisa Anderson",
+    "duration": "5 weeks",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "students": 178
+  },
+  {
+    "id": 10,
+    "title": "SQL for Web Developers",
+    "description": "Learn SQL, database queries, joins, and optimization techniques",
+    "instructor": "Robert Wilson",
+    "duration": "6 weeks",
+    "category": "Databases",
+    "level": "Beginner",
+    "students": 203
+  },
+  {
+    "id": 11,
+    "title": "Full-Stack JavaScript Development",
+    "description": "Complete guide to full-stack development with MERN stack",
+    "instructor": "James Thompson",
+    "duration": "12 weeks",
+    "category": "Web Development",
+    "level": "Advanced",
+    "students": 201
+  },
+  {
+    "id": 12,
+    "title": "Docker & Containerization",
+    "description": "Containerize applications with Docker, compose, and orchestration",
+    "instructor": "Nina Patel",
+    "duration": "5 weeks",
+    "category": "DevOps & Cloud",
+    "level": "Intermediate",
+    "students": 94
+  }
+]

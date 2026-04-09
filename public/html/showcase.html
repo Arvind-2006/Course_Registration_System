@@ -1,0 +1,379 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enhancement Showcase | Course Registration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <style>
+      .feature-card {
+        transition: all 0.3s ease;
+        border-left: 5px solid #007bff;
+      }
+      .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15) !important;
+      }
+      .badge-feature {
+        display: inline-block;
+        margin: 3px;
+      }
+      .demo-section {
+        background: #f8f9fa;
+        padding: 30px;
+        border-radius: 10px;
+        margin: 30px 0;
+      }
+      .tech-stack {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+      }
+      .tech-item {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="navbar-placeholder"></div>
+    
+    <main class="container page-wrap">
+      <div class="p-5 mb-4 bg-gradient rounded-3 shadow-sm" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+        <h1 class="display-4 fw-bold mb-3">🎉 Course Registration System - Enhanced Edition</h1>
+        <p class="fs-5 mb-0">Now with AJAX, AngularJS, New Models, and Dynamic Data Loading!</p>
+      </div>
+
+      <div class="row g-3 mb-5">
+        <div class="col-md-3">
+          <a href="/html/courses-enhanced.html" class="btn btn-primary w-100 btn-lg">
+            📚 Courses (Enhanced)
+          </a>
+          <small class="text-muted d-block text-center mt-2">With search & filtering</small>
+        </div>
+        <div class="col-md-3">
+          <a href="/html/instructors.html" class="btn btn-info w-100 btn-lg">
+            👨‍🏫 Instructors
+          </a>
+          <small class="text-muted d-block text-center mt-2">Browse experts</small>
+        </div>
+        <div class="col-md-3">
+          <a href="/html/categories.html" class="btn btn-success w-100 btn-lg">
+            📂 Categories
+          </a>
+          <small class="text-muted d-block text-center mt-2">By subject</small>
+        </div>
+        <div class="col-md-3">
+          <a href="/html/courses.html" class="btn btn-secondary w-100 btn-lg">
+            🔙 Original Courses
+          </a>
+          <small class="text-muted d-block text-center mt-2">Still works!</small>
+        </div>
+      </div>
+
+      <section class="mb-5">
+        <h2 class="display-6 fw-bold mb-4">✨ What's New</h2>
+        
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="card feature-card shadow-sm h-100">
+              <div class="card-body">
+                <h5 class="card-title">🗄️ Two New Database Models</h5>
+                <p class="card-text text-muted mb-3">
+                  Instructor and Category models with relationships to courses
+                </p>
+                <div class="mb-3">
+                  <h6 class="fw-bold">Instructor Model:</h6>
+                  <ul class="small mb-2">
+                    <li>name, email, expertise</li>
+                    <li>coursesAssigned array</li>
+                  </ul>
+                </div>
+                <div>
+                  <h6 class="fw-bold">Category Model:</h6>
+                  <ul class="small">
+                    <li>categoryName, description</li>
+                    <li>courses array</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card feature-card shadow-sm h-100">
+              <div class="card-body">
+                <h5 class="card-title">📁 Static JSON Files</h5>
+                <p class="card-text text-muted mb-3">
+                  Sample data in /public/data/ folder
+                </p>
+                <div class="mb-3">
+                  <h6 class="fw-bold">Files Created:</h6>
+                  <ul class="small">
+                    <li>📄 courses.json (5 courses)</li>
+                    <li>📄 instructors.json (5 instructors)</li>
+                    <li>📄 categories.json (5 categories)</li>
+                  </ul>
+                </div>
+                <p class="small text-success mb-0">✅ All preloaded with sample data!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card feature-card shadow-sm h-100">
+              <div class="card-body">
+                <h5 class="card-title">🔄 AJAX Integration</h5>
+                <p class="card-text text-muted mb-3">
+                  jQuery $.ajax() for dynamic data loading
+                </p>
+                <div class="mb-3">
+                  <h6 class="fw-bold">Features:</h6>
+                  <ul class="small">
+                    <li>✅ Load from JSON files</li>
+                    <li>✅ Load from API endpoints</li>
+                    <li>✅ Error handling</li>
+                    <li>✅ Real-time updates</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card feature-card shadow-sm h-100">
+              <div class="card-body">
+                <h5 class="card-title">🅰️ AngularJS Integration</h5>
+                <p class="card-text text-muted mb-3">
+                  ng-* directives for interactive UI
+                </p>
+                <div class="mb-3">
+                  <h6 class="fw-bold">Directives Used:</h6>
+                  <div class="mb-2">
+                    <span class="badge bg-primary badge-feature">ng-app</span>
+                    <span class="badge bg-primary badge-feature">ng-controller</span>
+                    <span class="badge bg-primary badge-feature">ng-repeat</span>
+                  </div>
+                  <div>
+                    <span class="badge bg-info badge-feature">ng-model</span>
+                    <span class="badge bg-info badge-feature">ng-click</span>
+                    <span class="badge bg-info badge-feature">ng-show</span>
+                    <span class="badge bg-info badge-feature">filter</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-section">
+        <h3 class="fw-bold mb-4">🔗 New API Endpoints</h3>
+        <div class="table-responsive">
+          <table class="table table-sm">
+            <thead class="table-dark">
+              <tr>
+                <th>Resource</th>
+                <th>GET</th>
+                <th>POST</th>
+                <th>PUT</th>
+                <th>DELETE</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>/api/instructors</strong></td>
+                <td>✅</td>
+                <td>✅ Admin</td>
+                <td>✅ Admin</td>
+                <td>✅ Admin</td>
+              </tr>
+              <tr>
+                <td><strong>/api/categories</strong></td>
+                <td>✅</td>
+                <td>✅ Admin</td>
+                <td>✅ Admin</td>
+                <td>✅ Admin</td>
+              </tr>
+              <tr class="table-info">
+                <td><em>All existing endpoints still work</em></td>
+                <td colspan="4">👍 Full backward compatibility</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <h3 class="fw-bold mb-4">🛠️ Technology Stack</h3>
+        <div class="tech-stack">
+          <div class="tech-item">
+            <h6>Frontend</h6>
+            <p class="small text-muted mb-2">Bootstrap 5</p>
+            <p class="small text-muted mb-2">AngularJS 1.8.2</p>
+            <p class="small text-muted">jQuery 3.7.1</p>
+          </div>
+          <div class="tech-item">
+            <h6>Backend</h6>
+            <p class="small text-muted mb-2">Express.js</p>
+            <p class="small text-muted mb-2">Node.js</p>
+            <p class="small text-muted">MongoDB</p>
+          </div>
+          <div class="tech-item">
+            <h6>Data</h6>
+            <p class="small text-muted mb-2">Static JSON</p>
+            <p class="small text-muted mb-2">Mongoose ODM</p>
+            <p class="small text-muted">AJAX/HTTP</p>
+          </div>
+          <div class="tech-item">
+            <h6>Security</h6>
+            <p class="small text-muted mb-2">Express-Session</p>
+            <p class="small text-muted mb-2">bcrypt</p>
+            <p class="small text-muted">Auth Middleware</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-section">
+        <h3 class="fw-bold mb-4">💻 Sample Code</h3>
+        
+        <div class="mb-4">
+          <h6 class="fw-bold text-primary">Load Courses from JSON with AJAX:</h6>
+          <pre><code>$.ajax({
+  url: "/data/courses.json",
+  method: "GET",
+  dataType: "json",
+  success: function(data) {
+    console.log("Courses:", data);
+    // Update UI with data
+  },
+  error: function(error) {
+    console.error("Failed to load:", error);
+  }
+});</code></pre>
+        </div>
+
+        <div class="mb-4">
+          <h6 class="fw-bold text-primary">AngularJS Search Filter:</h6>
+          <pre><code>&lt;input ng-model="searchText" placeholder="Search..."&gt;
+&lt;div ng-repeat="course in courses | filter:searchText"&gt;
+  {{ course.title }} - {{ course.instructor }}
+&lt;/div&gt;</code></pre>
+        </div>
+
+        <div>
+          <h6 class="fw-bold text-primary">AngularJS Controller:</h6>
+          <pre><code>var app = angular.module("courseApp", []);
+app.controller("courseCtrl", function($scope, $http) {
+  $http.get("/api/courses")
+    .then(function(response) {
+      $scope.courses = response.data.courses;
+    });
+});</code></pre>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <h3 class="fw-bold mb-4">📂 Updated Project Structure</h3>
+        <div class="card bg-light">
+          <div class="card-body">
+            <code style="font-size: 12px;">
+              course-registration-system/<br/>
+              ├── public/<br/>
+              │   ├── data/  <span class="badge bg-success ms-2">NEW</span><br/>
+              │   │   ├── courses.json<br/>
+              │   │   ├── instructors.json<br/>
+              │   │   └── categories.json<br/>
+              │   ├── html/<br/>
+              │   │   ├── courses-enhanced.html  <span class="badge bg-success ms-2">NEW</span><br/>
+              │   │   ├── instructors.html  <span class="badge bg-success ms-2">NEW</span><br/>
+              │   │   └── categories.html  <span class="badge bg-success ms-2">NEW</span><br/>
+              │   └── js/<br/>
+              │       ├── courses-angular.js  <span class="badge bg-success ms-2">NEW</span><br/>
+              │       ├── instructors-angular.js  <span class="badge bg-success ms-2">NEW</span><br/>
+              │       └── categories-angular.js  <span class="badge bg-success ms-2">NEW</span><br/>
+              ├── models/<br/>
+              │   ├── Instructor.js  <span class="badge bg-success ms-2">NEW</span><br/>
+              │   └── Category.js  <span class="badge bg-success ms-2">NEW</span><br/>
+              ├── controllers/<br/>
+              │   ├── instructorController.js  <span class="badge bg-success ms-2">NEW</span><br/>
+              │   └── categoryController.js  <span class="badge bg-success ms-2">NEW</span><br/>
+              └── routes/<br/>
+                  ├── instructorRoutes.js  <span class="badge bg-success ms-2">NEW</span><br/>
+                  └── categoryRoutes.js  <span class="badge bg-success ms-2">NEW</span>
+            </code>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-section">
+        <h3 class="fw-bold mb-4">✅ Enhancement Checklist</h3>
+        <div class="row">
+          <div class="col-md-6">
+            <ul class="list-unstyled">
+              <li class="mb-2">✅ Instructor model created</li>
+              <li class="mb-2">✅ Category model created</li>
+              <li class="mb-2">✅ Course model updated</li>
+              <li class="mb-2">✅ JSON data files created</li>
+              <li class="mb-2">✅ AJAX integration complete</li>
+              <li class="mb-2">✅ Search functionality works</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <ul class="list-unstyled">
+              <li class="mb-2">✅ Filtering functionality</li>
+              <li class="mb-2">✅ AngularJS directives used</li>
+              <li class="mb-2">✅ Three new pages created</li>
+              <li class="mb-2">✅ API endpoints functional</li>
+              <li class="mb-2">✅ Error handling added</li>
+              <li class="mb-2">✅ Backward compatibility maintained</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <h3 class="fw-bold mb-4">📚 Documentation</h3>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="card">
+              <div class="card-body">
+                <h6 class="card-title">📖 Enhancement Summary</h6>
+                <p class="card-text small text-muted">
+                  Complete overview of all changes and new features
+                </p>
+                <p><code>/ENHANCEMENT_SUMMARY.md</code></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card">
+              <div class="card-body">
+                <h6 class="card-title">🛠️ Developer Guide</h6>
+                <p class="card-text small text-muted">
+                  Code examples and detailed implementation guide
+                </p>
+                <p><code>/AJAX_ANGULAR_GUIDE.md</code></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <strong>🎉 Enhancement Complete!</strong><br/>
+        Your Course Registration System now has powerful new features. 
+        Start exploring the new pages and enjoy the improved user experience!
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/navbar.js"></script>
+  </body>
+</html> -->

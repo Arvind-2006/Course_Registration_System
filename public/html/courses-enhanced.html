@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="courseApp">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Courses | Course Registration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  </head>
+  <body ng-controller="courseCtrl">
+    <div id="navbar-placeholder"></div>
+    <main class="container page-wrap">
+      <!-- Header Section -->
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+          <h3 class="mb-0">All Courses</h3>
+          <small class="text-muted">Explore and enroll in available courses</small>
+        </div>
+        <button class="btn btn-info btn-sm" ng-click="loadCoursesFromJSON()">
+          <i class="bi bi-arrow-clockwise"></i> Refresh
+        </button>
+      </div>
+
+      <!-- Search & Filter Section (AngularJS) -->
+      <div class="card p-4 mb-4 bg-light">
+        <h5 class="mb-3">🔍 Search & Filter</h5>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <input
+              type="text"
+              ng-model="searchText"
+              class="form-control"
+              placeholder="Search by course title, instructor, or description..."
+            />
+            <small class="text-muted">Real-time search powered by AngularJS</small>
+          </div>
+          <div class="col-md-6">
+            <select ng-model="filterCategory" class="form-control">
+              <option value="">All Categories</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Frontend Frameworks">Frontend Frameworks</option>
+              <option value="Backend Development">Backend Development</option>
+              <option value="Databases">Databases</option>
+              <option value="DevOps & Cloud">DevOps & Cloud</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Add Course Form -->
+      <div class="card p-4 mb-4 hidden" id="adminCourseFormWrap">
+        <h5>➕ Add Course (Admin Only)</h5>
+        <form id="addCourseForm" class="row g-2">
+          <div class="col-md-6"><input id="title" class="form-control" placeholder="Title" required /></div>
+          <div class="col-md-6"><input id="instructor" class="form-control" placeholder="Instructor" required /></div>
+          <div class="col-md-6"><input id="duration" class="form-control" placeholder="Duration" required /></div>
+          <div class="col-md-12"><textarea id="description" class="form-control" placeholder="Description" required></textarea></div>
+          <div class="col-md-12"><button class="btn btn-primary" type="submit">Add Course</button></div>
+        </form>
+        <p id="courseMsg" class="mt-2 mb-0"></p>
+      </div>
+
+      <!-- Courses Display (AngularJS ng-repeat with filter) -->
+      <div class="row g-3">
+        <!-- Loading State -->
+        <div class="col-12" ng-show="loading" class="text-center">
+          <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <p class="mt-2 text-muted">Loading courses...</p>
+        </div>
+
+        <!-- Course Cards -->
+        <div
+          class="col-md-6 col-lg-4"
+          ng-repeat="course in courses | filter:{title:searchText, category:filterCategory}"
+          ng-show="!loading"
+        >
+          <div class="card h-100 shadow-sm hover-shadow" style="transition: all 0.3s ease;">
+            <div class="card-body">
+              <h5 class="card-title text-primary">{{ course.title }}</h5>
+              <p class="card-text text-muted small">
+                {{ course.description }}
+              </p>
+              <div class="mb-3">
+                <span class="badge bg-info text-dark">{{ course.category }}</span>
+                <span class="badge bg-secondary">⏱️ {{ course.duration }}</span>
+              </div>
+              <p class="mb-2">
+                <strong>👨‍🏫 Instructor:</strong> <br />
+                <small>{{ course.instructor }}</small>
+              </p>
+            </div>
+            <div class="card-footer bg-white border-top">
+              <button class="btn btn-sm btn-primary w-100" ng-click="enrollCourse(course)" ng-show="isLoggedIn">
+                📚 Enroll Now
+              </button>
+              <button class="btn btn-sm btn-warning w-100" ng-show="!isLoggedIn" onclick="window.location.href='/html/login.html'">
+                🔓 Login to Enroll
+              </button>
+              <button class="btn btn-sm btn-outline-danger w-100 mt-2" ng-click="deleteCourse(course.id)" ng-show="isAdmin">
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- No Results Message -->
+        <div class="col-12 text-center" ng-show="(courses | filter:{title:searchText, category:filterCategory}).length === 0 && !loading">
+          <div class="alert alert-warning">
+            <p class="mb-0">📭 No courses found matching your criteria.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Load Courses from API Button -->
+      <div class="mt-5 text-center">
+        <button class="btn btn-outline-primary" ng-click="loadCoursesFromAPI()">
+          📡 Load from Database
+        </button>
+      </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/common.js"></script>
+    <script src="/js/navbar.js"></script>
+    <script src="/js/courses-angular.js"></script>
+    <script src="/js/courses.js"></script>
+  </body>
+</html>

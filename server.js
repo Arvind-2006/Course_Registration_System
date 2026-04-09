@@ -9,6 +9,8 @@ const connectDB = require("./config/db");
 const authRoutes = require("./routes/authRoutes");
 const courseRoutes = require("./routes/courseRoutes");
 const enrollmentRoutes = require("./routes/enrollmentRoutes");
+const instructorRoutes = require("./routes/instructorRoutes");
+const categoryRoutes = require("./routes/categoryRoutes");
 
 const app = express();
 const mongoUri = process.env.MONGO_URI || "mongodb://127.0.0.1:27017/course_registration_system";
@@ -39,6 +41,8 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use("/api", authRoutes);
 app.use("/api/courses", courseRoutes);
 app.use("/api", enrollmentRoutes);
+app.use("/api/instructors", instructorRoutes);
+app.use("/api/categories", categoryRoutes);
 
 app.get("/", (_req, res) => {
   res.sendFile(path.join(__dirname, "public/html/index.html"));

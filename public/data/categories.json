@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "categoryName": "Web Development",
+    "description": "Core web development technologies including HTML, CSS, and JavaScript",
+    "courses": ["Web Development Fundamentals", "Advanced JavaScript"]
+  },
+  {
+    "id": 2,
+    "categoryName": "Frontend Frameworks",
+    "description": "Modern frontend frameworks like React, Vue, and Angular",
+    "courses": ["React for Beginners"]
+  },
+  {
+    "id": 3,
+    "categoryName": "Backend Development",
+    "description": "Server-side development with Node.js, Python, and Java",
+    "courses": ["Node.js Backend Development"]
+  },
+  {
+    "id": 4,
+    "categoryName": "Databases",
+    "description": "Database design and management including SQL and NoSQL",
+    "courses": ["Database Design with MongoDB"]
+  },
+  {
+    "id": 5,
+    "categoryName": "DevOps & Cloud",
+    "description": "Deployment, containerization, and cloud technologies",
+    "courses": []
+  }
+]

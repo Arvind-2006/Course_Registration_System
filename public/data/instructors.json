@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "expertise": "Full Stack Web Development",
+    "coursesAssigned": ["Web Development Fundamentals", "Advanced JavaScript"]
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "expertise": "JavaScript & Frontend Development",
+    "coursesAssigned": ["Advanced JavaScript"]
+  },
+  {
+    "id": 3,
+    "name": "Mike Johnson",
+    "email": "mike@example.com",
+    "expertise": "React & Frontend Frameworks",
+    "coursesAssigned": ["React for Beginners"]
+  },
+  {
+    "id": 4,
+    "name": "Sarah Williams",
+    "email": "sarah@example.com",
+    "expertise": "Backend & Node.js Development",
+    "coursesAssigned": ["Node.js Backend Development"]
+  },
+  {
+    "id": 5,
+    "name": "David Brown",
+    "email": "david@example.com",
+    "expertise": "Database Design & MongoDB",
+    "coursesAssigned": ["Database Design with MongoDB"]
+  }
+]

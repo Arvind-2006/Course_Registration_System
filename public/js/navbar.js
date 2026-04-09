@@ -9,7 +9,9 @@
         <div class="collapse navbar-collapse" id="mainNav">
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
             <li class="nav-item"><a class="nav-link" href="/html/index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="/html/courses.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="/html/courses-enhanced.html">📚 Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="/html/instructors.html">👨‍🏫 Instructors</a></li>
+            <li class="nav-item"><a class="nav-link" href="/html/categories.html">📂 Categories</a></li>
             <li class="nav-item"><a class="nav-link" href="/html/my-courses.html">My Courses</a></li>
             <li class="nav-item"><a class="nav-link" href="/html/dashboard.html">Dashboard</a></li>
           </ul>
