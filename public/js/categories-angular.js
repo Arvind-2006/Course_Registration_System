@@ -9,7 +9,7 @@ app.controller("categoryCtrl", function($scope, $http) {
   $scope.searchText = "";
   $scope.expandedIndex = {};
 
-  // Check if user is admin
+ 
   function checkAdmin() {
     $.ajax({
       url: "/api/auth/status",

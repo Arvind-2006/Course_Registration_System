@@ -1,36 +1,36 @@
 [
   {
     "id": 1,
-    "name": "John Doe",
-    "email": "john@example.com",
+    "name": "Dr. Kumar",
+    "email": "kumar@gmail.com",
     "expertise": "Full Stack Web Development",
     "coursesAssigned": ["Web Development Fundamentals", "Advanced JavaScript"]
   },
   {
     "id": 2,
-    "name": "Jane Smith",
-    "email": "jane@example.com",
+    "name": "Dr. Tilak Kumar",
+    "email": "tilak@gmail.com",
     "expertise": "JavaScript & Frontend Development",
     "coursesAssigned": ["Advanced JavaScript"]
   },
   {
     "id": 3,
-    "name": "Mike Johnson",
-    "email": "mike@example.com",
+    "name": "Dr. Michael",
+    "email": "michael@gmail.com",
     "expertise": "React & Frontend Frameworks",
     "coursesAssigned": ["React for Beginners"]
   },
   {
     "id": 4,
-    "name": "Sarah Williams",
-    "email": "sarah@example.com",
+    "name": "Dr. Sharma",
+    "email": "sharma@gmail.com",
     "expertise": "Backend & Node.js Development",
     "coursesAssigned": ["Node.js Backend Development"]
   },
   {
     "id": 5,
-    "name": "David Brown",
-    "email": "david@example.com",
+    "name": "Dr. Varma Yadhav",
+    "email": "varma@gmail.com",
     "expertise": "Database Design & MongoDB",
     "coursesAssigned": ["Database Design with MongoDB"]
   }

@@ -33,7 +33,8 @@
               class="form-control"
               placeholder="Search by course title, instructor, or description..."
             />
-            <small class="text-muted">Real-time search powered by AngularJS</small>
+            <small><br><br></small>
+            <!-- <small class="text-muted">Real-time search powered by AngularJS</small> -->
           </div>
           <div class="col-md-6">
             <select ng-model="filterCategory" class="form-control">
@@ -45,7 +46,7 @@
               <option value="DevOps & Cloud">DevOps & Cloud</option>
             </select>
           </div>
-        </div>
+          
       </div>
 
       <!-- Admin Add Course Form -->
@@ -88,9 +89,12 @@
                 <span class="badge bg-secondary">⏱️ {{ course.duration }}</span>
               </div>
               <p class="mb-2">
-                <strong>👨‍🏫 Instructor:</strong> <br />
+                <strong> Instructor:</strong> <br />
                 <small>{{ course.instructor }}</small>
               </p>
+              <button class="btn btn-sm btn-outline-danger w-100 mt-2" ng-click="deleteCourse(course._id || course.id)" ng-show="isAdmin">
+                Delete
+              </button>
             </div>
             <div class="card-footer bg-white border-top">
               <button class="btn btn-sm btn-primary w-100" ng-click="enrollCourse(course)" ng-show="isLoggedIn">
@@ -99,9 +103,10 @@
               <button class="btn btn-sm btn-warning w-100" ng-show="!isLoggedIn" onclick="window.location.href='/html/login.html'">
                 🔓 Login to Enroll
               </button>
-              <button class="btn btn-sm btn-outline-danger w-100 mt-2" ng-click="deleteCourse(course.id)" ng-show="isAdmin">
+              <!-- <button class="btn btn-sm btn-outline-danger w-100 mt-2" ng-click="deleteCourse(course.id)" ng-show="isAdmin">
                 Delete
-              </button>
+              </button> -->
+              
             </div>
           </div>
         </div>
@@ -114,12 +119,6 @@
         </div>
       </div>
 
-      <!-- Load Courses from API Button -->
-      <div class="mt-5 text-center">
-        <button class="btn btn-outline-primary" ng-click="loadCoursesFromAPI()">
-          📡 Load from Database
-        </button>
-      </div>
     </main>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>

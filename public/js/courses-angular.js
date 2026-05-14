@@ -1,4 +1,3 @@
-// AngularJS Course Application
 var app = angular.module("courseApp", []);
 
 app.controller("courseCtrl", function($scope, $http) {
@@ -10,28 +9,35 @@ app.controller("courseCtrl", function($scope, $http) {
   $scope.searchText = "";
   $scope.filterCategory = "";
 
-  // Check authentication status
   function checkAuthStatus() {
-    $.ajax({
-      url: "/api/me",
-      method: "GET",
-      headers: { "X-Requested-With": "XMLHttpRequest" },
-      success: function(data) {
-        $scope.$apply(function() {
-          $scope.isLoggedIn = data.isAuthenticated === true;
-          $scope.isAdmin = data.role === "admin";
-        });
-      },
-      error: function() {
-        $scope.$apply(function() {
-          $scope.isLoggedIn = false;
+  $.ajax({
+    url: "/api/me",
+    method: "GET",
+    headers: { "X-Requested-With": "XMLHttpRequest" },
+    success: function(data) {
+      $scope.$apply(function() {
+        // Corrected mapping:
+        $scope.isLoggedIn = data.isAuthenticated === true;
+        
+        // Access role through the user object
+        if (data.user && data.user.role === "admin") {
+          $scope.isAdmin = true;
+        } else {
           $scope.isAdmin = false;
-        });
-      }
-    });
-  }
+        }
+        
+        console.log("Auth Check:", { loggedIn: $scope.isLoggedIn, admin: $scope.isAdmin });
+      });
+    },
+    error: function() {
+      $scope.$apply(function() {
+        $scope.isLoggedIn = false;
+        $scope.isAdmin = false;
+      });
+    }
+  });
+}
 
-  // Load courses from static JSON file using AJAX
   $scope.loadCoursesFromJSON = function() {
     $scope.loading = true;
     
@@ -56,7 +62,6 @@ app.controller("courseCtrl", function($scope, $http) {
     });
   };
 
-  // Load courses from Database API
   $scope.loadCoursesFromAPI = function() {
     $scope.loading = true;
     
@@ -84,7 +89,6 @@ app.controller("courseCtrl", function($scope, $http) {
 
     const courseTitle = course.title || course.name;
     
-    // Use JSON enrollment endpoint for JSON-based courses
     const enrollData = {
       courseId: course.id,
       courseName: courseTitle
@@ -100,14 +104,14 @@ app.controller("courseCtrl", function($scope, $http) {
         console.log("✅ Enrollment successful:", response);
         alert("🎉 Successfully enrolled in " + courseTitle);
       },
-      error: function(error) {
+      error: function(error){
         console.error("❌ Enrollment failed:", error);
         const errorMsg = error.responseJSON?.message || "Enrollment failed";
         
-        if (error.status === 401) {
+        if (error.status === 401){
           alert("⚠️ Your session has expired. Please log in again.");
           window.location.href = "/html/login.html";
-        } else if (error.status === 409) {
+        } else if(error.status === 409){
           alert("ℹ️ You are already enrolled in this course!");
         } else {
           alert("❌ " + errorMsg);
@@ -144,5 +148,5 @@ app.controller("courseCtrl", function($scope, $http) {
 
   // Initialize - Load courses on page load
   checkAuthStatus();
-  $scope.loadCoursesFromJSON();
+ $scope.loadCoursesFromAPI();
 });

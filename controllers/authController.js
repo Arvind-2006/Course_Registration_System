@@ -3,12 +3,22 @@ const User = require("../models/User");
 
 const validateEmail = (email) => /\S+@\S+\.\S+/.test(email);
 
+const validateName = (name) => {
+  const regex = /^[a-zA-Z\s]+$/;
+  return regex.test(name) && name.trim().length > 0;
+};
+
 const signup = async (req, res) => {
   try {
     const { name, email, password } = req.body;
 
     if (!name || !email || !password) {
       return res.status(400).json({ message: "All fields are required." });
+    }
+
+  
+  if (!validateName(name)) {
+      return res.status(400).json({ message: "Name must contain only letters and spaces." });
     }
 
     if (!validateEmail(email)) {

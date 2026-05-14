@@ -61,6 +61,7 @@ $.get("/api/me").done(function (data) {
   loadCourses();
 });
 
+
 $("#addCourseForm").on("submit", function (e) {
   e.preventDefault();
 

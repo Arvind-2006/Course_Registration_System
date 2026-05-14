@@ -45,17 +45,41 @@ const updateCourse = async (req, res) => {
   }
 };
 
+// const deleteCourse = async (req, res) => {
+//   try {
+//     const { id } = req.params;
+//     const course = await Course.findByIdAndDelete(id);
+
+//     if (!course) {
+//       return res.status(404).json({ message: "Course not found." });
+//     }
+
+//     res.status(200).json({ message: "Course deleted." });
+//   } catch (error) {
+//     res.status(500).json({ message: "Failed to delete course." });
+//   }
+// };
+
+const mongoose = require('mongoose');
+
 const deleteCourse = async (req, res) => {
   try {
     const { id } = req.params;
+
+    // 1. Check if ID is a valid MongoDB ObjectID
+    if (!mongoose.Types.ObjectId.isValid(id)) {
+      return res.status(400).json({ message: "Invalid Course ID format for Database." });
+    }
+
     const course = await Course.findByIdAndDelete(id);
 
     if (!course) {
-      return res.status(404).json({ message: "Course not found." });
+      return res.status(404).json({ message: "Course not found in Database." });
     }
 
     res.status(200).json({ message: "Course deleted." });
   } catch (error) {
+    console.error("Delete Error:", error); // This logs the actual error to your terminal
     res.status(500).json({ message: "Failed to delete course." });
   }
 };

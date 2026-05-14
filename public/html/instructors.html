@@ -14,7 +14,7 @@
       <!-- Header Section -->
       <div class="d-flex justify-content-between align-items-center mb-4">
         <div>
-          <h3 class="mb-0">👨‍🏫 Course Instructors</h3>
+          <h3 class="mb-0">Course Instructors</h3>
           <small class="text-muted">Meet our experienced instructors</small>
         </div>
         <button class="btn btn-info btn-sm" ng-click="loadInstructorsFromJSON()">
@@ -76,7 +76,7 @@
           <div class="card h-100 shadow-sm hover-shadow" style="transition: all 0.3s ease;">
             <div class="card-body">
               <div class="text-center mb-3">
-                <div class="display-4" style="color: #007bff;">👨‍🏫</div>
+                <div class="display-4" style="color: #007bff;"></div>
               </div>
               <h5 class="card-title text-center">{{ instructor.name }}</h5>
               <p class="card-text text-muted text-center">
@@ -84,11 +84,11 @@
               </p>
               <hr />
               <p class="mb-2">
-                <strong>📧 Email:</strong> <br />
+                <strong>Email:</strong> <br />
                 <small>{{ instructor.email }}</small>
               </p>
               <p class="mb-0">
-                <strong>📚 Courses Assigned:</strong> <br />
+                <strong>Courses Assigned:</strong> <br />
                 <small ng-repeat="course in instructor.coursesAssigned">
                   {{ course }}<span ng-show="!$last">, </span>
                 </small>
@@ -111,17 +111,17 @@
         <!-- No Results Message -->
         <div class="col-12 text-center" ng-show="(instructors | filter:{name:searchText, expertise:filterExpertise}).length === 0 && !loading">
           <div class="alert alert-warning">
-            <p class="mb-0">📭 No instructors found matching your criteria.</p>
+            <p class="mb-0">No instructors found matching your criteria.</p>
           </div>
         </div>
       </div>
 
       <!-- Load from API Button -->
-      <div class="mt-5 text-center">
+      <!-- <div class="mt-5 text-center">
         <button class="btn btn-outline-primary" ng-click="loadInstructorsFromAPI()">
           📡 Load from Database
         </button>
-      </div>
+      </div> -->
     </main>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
